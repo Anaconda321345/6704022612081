@@ -1,0 +1,31 @@
+body{
+    background-color: #fbe6e6;
+}
+h1{
+    color: #855e5e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+.name{
+    color: #8a6868;
+}
+#title{
+    color: #855e5e;
+}
+img{
+    border: 3px solid #583e3e;
+    border-radius: 15px;
+    padding: 10px;
+    /*margin: 20px;*/
+    box-shadow: 5px 5px 10px gray;
+    background-color: white;
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+img:hover{
+    border-color: rgb(55, 36, 36);
+    transform: scale(1.1);
+}
